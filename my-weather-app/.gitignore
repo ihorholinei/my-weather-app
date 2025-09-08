@@ -1,0 +1,12 @@
+# === Terraform ===
+**/.terraform/               # кеш модулів і провайдерів
+**/.terraform.lock.hcl       # lockfile (можеш залишати, але часто ігнорять)
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+backend.hcl                  # конфіг бекенду з секретами
+
+# === Локальне / тимчасове ===
+.terraform/
+.terraform.tfstate*
