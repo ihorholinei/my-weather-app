@@ -18,26 +18,6 @@ variable "public_subnets" {
  }
 
 
-variable "private_subnets" {
-  type        = list(string)
-  default     = []
- 
-}
-
-
-variable "enable_nat_gateway" {
-  type        = bool
-  default     = false
-
-}
-
-variable "single_nat_gateway" {
-  type        = bool
-  default     = true
-
-}
-
-
 variable "cluster_name" {
   type        = string
 

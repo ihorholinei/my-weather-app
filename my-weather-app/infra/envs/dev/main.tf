@@ -14,10 +14,9 @@ module "vpc" {
   cidr            = var.vpc_cidr
   azs             = var.azs
   public_subnets  = var.public_subnets
-  private_subnets = var.private_subnets
-
-  enable_nat_gateway = true
-  single_nat_gateway = true
+  
+  
+  
 
   cluster_name = var.cluster_name
   tags         = local.common_tags
@@ -51,6 +50,3 @@ output "vpc_id"             {
 output "public_subnet_ids"  {
      value = module.vpc.public_subnet_ids
       }
-output "private_subnet_ids" {
-     value = module.vpc.private_subnet_ids 
-     }

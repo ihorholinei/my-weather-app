@@ -22,21 +22,7 @@ variable "public_subnets" {
 }
 
 
-variable "private_subnets" {
-  type        = list(string)
-  default     = []
-}
 
-
-variable "enable_nat_gateway" {
-  type        = bool
-  default     = false
-}
-
-variable "single_nat_gateway" {
-  type        = bool
-  default     = true
-}
 
 # ----- EKS core node group (мінімально й дешево) -----
 variable "core_instance_types" {
