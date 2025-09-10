@@ -21,4 +21,5 @@ module "vpc" {
   }
 
   tags = var.tags
+  #tags
 }
